@@ -1,12 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// The Clockmaker's Study — a point-and-click escape room game (Node 22, standard library only).
+// The game is this directory's game/ folder: one self-contained index.html a desktop browser
+// loads offline, no library and no network request. You are locked in a clockmaker's study
+// for ten minutes: find the screwdriver, open the vent, take the brass key, read the note,
+// set the grandfather clock to 8:45, crack the safe keypad (the painting's year, reversed),
+// take the golden key and escape before the lock seals. Bilingual EN/中文, mouse and keyboard.
+// This program hands the game in: it copies game/ and screenshots/ from beside this file to
+// /output and writes /output/dossier.json, the summary the judge reads, with the vendored
+// make.fun library.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
